@@ -1,46 +1,46 @@
 {
-  "updated": "30-Nov-2026 19:57",
+  "updated": "02-Dec-2026 03:59",
   "current_policy_rates": {
     "bank_rate": {
       "label": "Bank Rate",
       "value": 5.75,
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "msf_rate": {
       "label": "Marginal Standing Facility (MSF) Rate",
       "value": 5.75,
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "repo_rate": {
       "label": "Repo Rate",
       "value": 5.5,
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "reverse_repo_rate": {
       "label": "Reverse Repo Rate",
       "value": 3.35,
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "sdf_rate": {
       "label": "Standing Deposit Facility (SDF) Rate",
       "value": 5.25,
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     }
   },
   "market_pulse": {
-    "sensex": 83339.26,
-    "nifty": 25607.2,
-    "as_of": "2026-11-30",
+    "sensex": 84483.08,
+    "nifty": 25893.25,
+    "as_of": "2026-12-02",
     "source": "RBI homepage (rbi.org.in)"
   },
   "indicators": {
@@ -49,10 +49,6 @@
       "unit": "Index",
       "source": "FRED",
       "points": [
-        {
-          "date": "2021-12-01",
-          "value": 138.1607
-        },
         {
           "date": "2022-01-01",
           "value": 137.8302
@@ -217,10 +213,6 @@
       "unit": "%",
       "source": "FRED",
       "points": [
-        {
-          "date": "2021-12-01",
-          "value": 6.44032
-        },
         {
           "date": "2022-01-01",
           "value": 6.643025
@@ -461,14 +453,6 @@
       "unit": "\u20b9 per $",
       "source": "FBIL via Frankfurter API",
       "points": [
-        {
-          "date": "2021-11-30",
-          "value": 75.0885
-        },
-        {
-          "date": "2021-12-01",
-          "value": 74.9163
-        },
         {
           "date": "2021-12-02",
           "value": 74.9989
@@ -5761,9 +5745,14 @@
           "date": "2026-11-30",
           "value": 5.5,
           "note": "RBI homepage 'Current Rates' panel (rbi.org.in)"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.5,
+          "note": "RBI homepage 'Current Rates' panel (rbi.org.in)"
         }
       ],
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-02"
     },
     "wpi_yoy": {
       "label": "WPI (All Commodities Index)",
