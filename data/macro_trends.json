@@ -1,5 +1,5 @@
 {
-  "updated": "16-Dec-2026 02:49",
+  "updated": "16-Dec-2026 17:47",
   "current_policy_rates": {
     "bank_rate": {
       "label": "Bank Rate",
@@ -38,8 +38,8 @@
     }
   },
   "market_pulse": {
-    "sensex": 84602.55,
-    "nifty": 25931.5,
+    "sensex": 84459.91,
+    "nifty": 25900.6,
     "as_of": "2026-12-16",
     "source": "RBI homepage (rbi.org.in)"
   },
@@ -5276,9 +5276,13 @@
         {
           "date": "2026-12-08",
           "value": 92.554
+        },
+        {
+          "date": "2026-12-09",
+          "value": 92.4109
         }
       ],
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-09"
     },
     "repo_rate": {
       "label": "RBI Repo Rate (from official RBI announcements)",
