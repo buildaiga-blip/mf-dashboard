@@ -1,5 +1,5 @@
 {
-  "updated": "20-Dec-2026 17:35",
+  "updated": "21-Dec-2026 21:21",
   "source": "api.mfapi.in (AMFI NAV data), classified client-side",
   "categories": [
     {
@@ -926,7 +926,7 @@
       "rating": "High Risk",
       "horizon": "5+ Years",
       "rank_metric": "1Y",
-      "avg": 8.89,
+      "avg": 8.92,
       "funds": [
         {
           "schemeCode": 152018,
@@ -955,14 +955,14 @@
         {
           "schemeCode": 148595,
           "fund": "DSP Value Fund - Direct Plan - Growth",
-          "1M": 1.24,
-          "3M": 6.7,
-          "6M": 5.29,
-          "1Y": 10.31,
-          "3Y": 14.6,
-          "5Y": 14.36,
-          "nav": 25.874,
-          "nav_date": "17-Dec-2026"
+          "1M": 1.9,
+          "3M": 6.64,
+          "6M": 5.53,
+          "1Y": 10.6,
+          "3Y": 14.59,
+          "5Y": 14.41,
+          "nav": 25.933,
+          "nav_date": "18-Dec-2026"
         },
         {
           "schemeCode": 118935,
@@ -2031,8 +2031,8 @@
           "1Y": null,
           "3Y": null,
           "5Y": null,
-          "nav": 102.496,
-          "nav_date": "20-Dec-2026"
+          "nav": 102.5129,
+          "nav_date": "21-Dec-2026"
         },
         {
           "schemeCode": 146191,
