@@ -1,5 +1,5 @@
 {
-  "updated": "23-Dec-2026 11:11",
+  "updated": "23-Dec-2026 18:42",
   "categories": [
     "India",
     "Finance & Markets",
@@ -9,51 +9,267 @@
   "items": [
     {
       "category": "Geopolitics",
-      "title": "America\u2019s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
-      "published": "23-Dec-2026 11:00 UTC",
-      "published_iso": "2026-12-23T11:00:35+00:00"
-    },
-    {
-      "category": "Finance & Markets",
-      "title": "Foreign-backed mid-sized banks could gain ground in India\u2019s lending market: Report",
-      "source": "DD India",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSEpNbjdmeFlHU25hc05RLWdCSi03M2lpZGFSNHBpV0JYcjBkTEJyNHZtS1NFSTNWd2xXWE1peTZPMW4taFoxcTNjRkxoY19kOWQ3QlNGSlF5eFl1OGNyVGV2VmRlZUZfNlIxcUtyV0R1NW5jaWdrTlVQcmhYS28tbE1xd1VvNWUyekk2a3lTbGRsd0ZPVG9aTV9VM182MmdsYVo5VWwzNEdYSWF6YVd6Tg?oc=5",
-      "published": "23-Dec-2026 10:42 UTC",
-      "published_iso": "2026-12-23T10:42:14+00:00"
-    },
-    {
-      "category": "Economy",
-      "title": "'What did Korea war have to do with India's inflation?': PM Modi targets Nehru over rising...",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQ3NZZTFMVnlSS2dFb1lBV3UxZDRzWnM1SUFNQk9XWGZnTUVmN2xRWWVUYjg1MlNUX05BS2pXUGJQdUZBRTFUNVdMUkdkWUJGMnIyZ2dkeVJZNktmZ21mNW9KTXRDLXVDaVNVZGs5U19iZzR2VW9DenlWWDg0NFBCVkZhVk9rMUc4Z1E2OVFlVWpOMXZnb1YyWkNmUlV1ZDFGU0Y4NXZjUE45dVltTDBDNTM1enR0MTEyREpwbkdmbllxSnI3dzBPdlZmcWg4Mi1zV1VQZG9FZ19qdVdyNGRWWWFyRjB3cUlvZEx6dTQzellLeGVpLVk5Sm1zRnpVYTJNTTlBS9IBigJBVV95cUxNaGtnS29ISjJkSDlpeVhJcjZtdElud2ZMNU0tODlaQzdwV3FnMVM1OVFZYWRCU2hFVVpVNFU1NF9Sd1NsZF8ydVRrZW83bjM0b2Jxb0J1a2FwTXhWWXZxbHFUOVNWZlNkU1c1UzV6QzFPeS1sNi04X25qZ0xVd0d4ZmVQOFRUaTE5bC12Sm0xS241Q3c1TGhnWWR2c2djQ3R5bndNVXVmeFAxaHFwRnFpMHJ2cE5YcE5aQndacVctN0pwbXlOZWloVXM4NkFtVnhsY3RFYS1XTHY0MGt0UXo5MVVZVkJnNXYxYVhZdjAwUV9XbEc4N0YwVVhXLU9EdnJnRjlxbmVRYy1ldw?oc=5",
-      "published": "23-Dec-2026 10:41 UTC",
-      "published_iso": "2026-12-23T10:41:01+00:00"
-    },
-    {
-      "category": "Finance & Markets",
-      "title": "India stocks mixed at close of trade; Nifty 50 down 0.02%",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX09xbDNNb0JtelcxMnBUeXNXcmFRR1pqRWdWWkgwXzRETDdEODhUU1QybFZKY2VJOEVrcVRkeGg0eEFLWGc5SEFqdXNjOTBfSVFnU09Ra0NaXzdrR1BLRVJES2dBWk9kbGVtNF9UZng1NU1zdU9zZUpIUEpmMGdvNndQUDJ2ak1jajFPcXhQT2Fwb1RUcnc0ZnBaVEw0YVAwc3RkMDF6WXlUUVhSSTRyWQ?oc=5",
-      "published": "23-Dec-2026 10:33 UTC",
-      "published_iso": "2026-12-23T10:33:23+00:00"
+      "title": "Highlight Reel: Risky Business? Financial Exclusion, Humanitarian Action & Sanctions",
+      "source": "Charity & Security Network",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXFxTTlEN19WSnJ5eWRWMER4UG9XOUk3TEJkTnhKM2tDa0hnbjVfTkM0dWdMd2haZUVCaXQtaWZrX2ZkOTNVamU0VFpmMHR5a19MNFlrTDBFV19pbW9VSGpMTDJCaWR5ajY1c0wyaVA1YWJNbmVYUkU0WmRiQXhIV01vbGpvclVRQUVsMHdqalBpSWF2YVdreW9xTlY3Z0Y5bGlFaWk5RXEzNFdvaDk2TWFLOGVZMzNwVk1KSGpWZw?oc=5",
+      "published": "23-Dec-2026 18:27 UTC",
+      "published_iso": "2026-12-23T18:27:17+00:00"
     },
     {
       "category": "Geopolitics",
-      "title": "'Ruined by Baboons': Ethiopians Grapple with Human-wildlife Conflict",
-      "source": "ASHARQ AL-AWSAT English",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkJIYVExZlNIeUtYdHY3Y2xURGxBMS1TOG9ZNmluNVNadUJuSHA3NDZma2p5VWstNFctbW90UG45bmVXSGRxdzJ0MmlhcGhCc090WUdJbDNtZmdkbVpyYlJySUVqUVdKM3hXSW1OTmJtc2tVcjVKU0RadTVmT1JteE10Slc3YkVacEIxc3dfUDdXRmVrZ1dkdnRYLXl1clNtdExjVg?oc=5",
-      "published": "23-Dec-2026 10:28 UTC",
-      "published_iso": "2026-12-23T10:28:12+00:00"
+      "title": "Can Sanctions Reopen the Merits? The Reibel Opinion and EU Public Policy Review",
+      "source": "Wolters Kluwer",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONkxGa3U3VDlkeGFwNC1maDFrclVoN0ppd2dncEFOcGh5YUZkYnY5T2xmSWNJWXpjUlJ3WURpMXdGZzVSUjJLeWQ1RU14dmJJVV9QZkIyc2RQZnhWYTJoOENPR09SR0xuSWY2VnNCYmJJNmNkLWlGNkExMUduUzlFOU9sZE5tNGNwVWY0WXlrM1RsOWxsemJCODB2LURzb2hvcEwtaWV1YWVfaHk5Z1U1anpqcGxoWmwwTi1tWEVqY0NOQmV3cWcySWpiYkhtQQ?oc=5",
+      "published": "23-Dec-2026 17:24 UTC",
+      "published_iso": "2026-12-23T17:24:14+00:00"
+    },
+    {
+      "category": "India",
+      "title": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility",
+      "source": "Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NZmV1QjBaMXJpeXZRbXBMbmhUMDFwUVBtZVpXNHBvVmlXWEw1WkVCMVd4VE9BV21zd2ZueGs4U1A1a0tkMDRxQV9kX29HSWQ3UVl0WHNMZzhOTms5a2ZvOVhDdTlsTDJEQWtkZEN5T29NNFNiaUFB?oc=5",
+      "published": "23-Dec-2026 17:11 UTC",
+      "published_iso": "2026-12-23T17:11:26+00:00"
     },
     {
       "category": "Economy",
-      "title": "Gold edges higher as oil prices ease; US inflation data eyed",
+      "title": "Gold falls as US rate-hike bets persist despite soft inflation data",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "published": "23-Dec-2026 09:44 UTC",
-      "published_iso": "2026-12-23T09:44:12+00:00"
+      "published": "23-Dec-2026 16:42 UTC",
+      "published_iso": "2026-12-23T16:42:18+00:00"
+    },
+    {
+      "category": "Geopolitics",
+      "title": "Shrinking forests heighten human-wildlife conflict, endanger biodiversity",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTlVmcUtjWldiN1V4MzlDZ0c1emtMSm5SdHFvWlpZYkdWazlnSHBDbmlnOW0yZlNTU1lCWjJxUjVmeVZ0RU1waW1ORDU3dlNGNlJMOERVeE1TTHNFMFkxem8wUnpBY2VLWHVHd1BING5acFJyLV93ZFVfT0VMNmk5OUNOMmw5NmJDam1PeUQxcHVGdGI4XzBLdFA2cFdJY00yZ3pjV0cxSHo0OERqS0FLOEVpcE1SWXREQ0d6akZmZ2M2M3dob0kyVVlrSV9vSl9GVU0xbnJfdDJ0aWZz0gHiAUFVX3lxTE0xaExTdzc4MzVYUnZYeUpKQWdWZEJEUFdpeXFhaU9xT2M2ZlA0YzZLaml5Z2t4RkZwUXo5WEFfYXlJMURqdkVvRXllTzNZWEFkOFp5NUI2Yzljc1Q4MTg0ZzBjZFNFZUNrLVZhSFJ4MnBLQWMwcjNTU2pZSTc0RWFaT0QzLU9OZlNNQl9wN2JROHMtdDJFZFhQaVZCUkpUdVNPMGJHUmJMeG1kZTRSQWFBN3dWTW11ZEg0amVpZ0VrQ0hYTng3NGdnUDREZ0VWV1hoaDc1OHBoTzh6dGNjN2syMkE?oc=5",
+      "published": "23-Dec-2026 16:41 UTC",
+      "published_iso": "2026-12-23T16:41:56+00:00"
+    },
+    {
+      "category": "Geopolitics",
+      "title": "Human-wildlife conflict rising in Karnataka: Minister Reddy",
+      "source": "Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHZoU3k0RjdHeXkzaWg3SmtLbjBsSTNWVTZsSnFMRU1iNmM0QWdheVB6bXVtRld0QkRldVZSN1VSeXdPRi1qZ0NObFk1cTNEbkVSTVpNVE9PeEdFMFh5bmFaci00bUM1SjJoajAyODc5WWVSNzZoNFdaWWpRaXpvR0QyVktNRFhuamt5UEVydDNiVG9PaE1CTXVsZHdaRENMN29YcEJsaGxTWW5ENVJjbQ?oc=5",
+      "published": "23-Dec-2026 16:40 UTC",
+      "published_iso": "2026-12-23T16:40:21+00:00"
+    },
+    {
+      "category": "India",
+      "title": "India Emerges as Third-Largest Arms Exporter to Europe: Defence Secretary",
+      "source": "News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1k4UzY5a3RHV01oMGw3YnN5eUktYVNFVWNjTUdGSERsT0hGLXBNX1dPdV9iNmV2M2R5WVZpRWFTYWdfNjdyUTl6UTNWWUdhOS04b1E3WldKbWp5QjlOVV9iN3BkMmMyWG5PNkwxZG8xVFRxTDJUM2RMdEtQMUxjUTZBcE14WUp3TmZlWkhfTkJiX1liWXV2VXdaZThCUGs?oc=5",
+      "published": "23-Dec-2026 16:34 UTC",
+      "published_iso": "2026-12-23T16:34:28+00:00"
+    },
+    {
+      "category": "India",
+      "title": "15th India National Schools Chess Championship breaks participation record",
+      "source": "FIDE",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaFBRdWNSZnV6MnBMSzdMUWFlRjFqVXk4Um5VNWRZNFVEWXFBaS1BX3VHS050SVphaDdROEcwUDRzMExhSWZpbEJlOU9PUzA3RkFQLW9SWnZUaXVJTnM4NzNNbnNIcjd5TlR2c3A3WXhRNHNleGpVZlNST2JUa3J1TVU4NkExNzFVTUpHT09oYzk0RjdmRGlkdHctRjg?oc=5",
+      "published": "23-Dec-2026 16:07 UTC",
+      "published_iso": "2026-12-23T16:07:34+00:00"
+    },
+    {
+      "category": "Economy",
+      "title": "India and Georgia discuss strengthening cooperation in fields of economy, education and culture",
+      "source": "The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWWZpSzRWUVhtMV9jVTRPYkhpejhrYUxoUnJWTnpnTlpwd0wyVTN3NU9IdVZsRmRkNS1zXzl6U2k0RUM1bm84V2FuV0JsMlk2VE1XSzNFVlNqQ3ZkSTRGR1Z5b2lyWktTdktNZ1E2Nk14bllXTjFaek5HaWtKY2t6cms4YVJjLW9jNUNkQ0R0MXAxNWxMb0VoZWZKSi1FN3Zkak1UalVseU9nMDRZZVdjVnR4RnBldjM1UUl4QU85ZmsteXNCQWVWTHZmVzRWOG9J0gHUAUFVX3lxTFBzN0YxaTUwRUxPeWU5d1FoU0dDYmgzWTBaRmpQZEYySDlBRG4yLTJFMnMtemV1eTlwclM2bndOWjVPSHEyZkZfWlBFYVM2UGV1OTRxMzNLUzFhdXQzemdYTWJaQVlNVm9mY28zdGJnZUhEZEU3Q3p6NHlFYkI4b19URVlfbkN6YngxcGpaTDJvMy1MeTlkZ28tUUtLNjhKaGU1eWVMT3BvdGRwNFdDM3NjTWVwUXpJUE9tSFVzcG5ja2JwakdlRnVGb1FYS2FuWlFEaXMw?oc=5",
+      "published": "23-Dec-2026 14:57 UTC",
+      "published_iso": "2026-12-23T14:57:21+00:00"
+    },
+    {
+      "category": "Geopolitics",
+      "title": "China rejects new US sanctions on Iran, vows to protect its companies\u2019 interests",
+      "source": "Middle East Monitor",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSEFlNVZzQ0h4UGRya094QnVqZWNWOTRma3Y2ZkxpVXdqNkZsRVBWVEpTdzRDbGVyX0E3MW5GUHE0VWpOOUNuajZSQnhJdnhic0hsWGs1MVRCUV9SeGJOMHBvRTRSQXB5UFpYNlUzUXhHWXhUaDV2Mnh2NUppV2NuMWIxYk1UdnZnNzV4bmVpUDUtZGpYNGFzc29zNHp1SXVNUXphZ0VFeE9BNG1KNEVvMG5ocUxlY1I5M0lFUlVlVdIBxAFBVV95cUxPV0JFYkNjR3M4a0hCLUVySFRhTWJPSXJlZE1TcjBMal9YS3hTdnJXSjd0eTFiVUpBWlQxQVBzdmo3WVY3bHRreHVia0Y5eHlVdXloandPTktydk9VckcwQ2tMZlVQUlVlckZFZVEtcjVhU09DbFF1bmppTGxyamxBZmlnUFpGYWcyMC1RS2JVb1I1UjRIal95QUgxLUVlbElwdlNURnJVaVEwZG9zQnh5eXV3SnY5bl9Ienl5bWZfck1aNnph?oc=5",
+      "published": "23-Dec-2026 14:54 UTC",
+      "published_iso": "2026-12-23T14:54:00+00:00"
+    },
+    {
+      "category": "Economy",
+      "title": "Shehbaz Sharif admits India\u2019s economy got ahead of Pakistan as they \u2018just watched\u2019",
+      "source": "MorungExpress",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzJldXdFVU4xb2k3NW8tdGVqaVF6VFN5Nlg4VmJIWFZuWFotVzlSVXVxSzVpdGxNY1d6UnpncWRRU2xwd1hCM29teTJDSVNtcV9hOTRvb002V05YMDRoRGlOcWZfMGliWXFhNFhfX1Q4bjNhOGlUMHFRWFBhdVFFbjRrdjB4T0FZaVRud0ZPSklmaG13YTBiMi0wV1JsZWZVZHpjYW9Mbmk2Si0zVHc?oc=5",
+      "published": "23-Dec-2026 14:46 UTC",
+      "published_iso": "2026-12-23T14:46:46+00:00"
+    },
+    {
+      "category": "India",
+      "title": "He beat Sushil, won Olympic gold \u2014 now he is building India\u2019s next champions",
+      "source": "The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDZLaDJQdHJ2N08tWHBPMjdwX0U4RGZNVnc5TkRaVUpEdTViMEtXa2lWbDJyNU82bU1rSmdRQnM3T2JScm1MbjN6Mm1nSkh6QW5UdVBjdndJV1dtSmtFNmFkV2FIUXU1cXdKckdLb2lmYzZxdm1sSkd0MU04WlQ4RnJDUThNZ1ZhQmRENVBFeTdKblE2YlVxbnY5d08xek9wOFZManpMVlA4aU92dW1WUUY3dWTSAbsBQVVfeXFMTk9xcmVvVHB1Q1h2bERsUVhSaXhmVFBSOHF1M2R2ckJTQnJGaUp2djBhYjlITjRfcDdZWmROQ0EyZVdHM3F3aU9EMW1qXzItREE1UU9iUFZPdmE2dW9CbTBwclBxZ25uZnJNT2FiVEpWZkIyeUo1cndENGlsMVBLdnlMb2xJX0RxREVBdnZqaW1ZNjY0N2hLc1h3VXVYVlZkZm1FWHNoVVVWYXFaOGVKeDdBODdFRVozb0Ztdw?oc=5",
+      "published": "23-Dec-2026 14:28 UTC",
+      "published_iso": "2026-12-23T14:28:10+00:00"
+    },
+    {
+      "category": "Finance & Markets",
+      "title": "Indian banks face worst cash crunch since 2010 on tax drain",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX3NpYTNHLWdGU1Z4b3liYm1wNnJIeEU3Z2VPSk00SHA0VjRNbW5BaEtEQ1d4b2xoWEgtMXNPLTZjME1qbnVYOTFPS3d6aUZhNUdDTkQ4QkdxZkN5VlFpMWxtOVBCZVBGOFJMNUN6cm1Xc3ZpZGVtY003TzAxUkdLbmV1MG9KOExpalB1Z2JEOVZ4Y0QzVkpPZ0F1Z003UUFfZUVhWVRYQV9PU1padUZSTjExdDVPTGxWTHB5SdIBwgFBVV95cUxQY21GQlRDSFRJOVJNejh1Vk9xeWJ6aG9jU25TQWVWdVdGdDl2VWV1aHNWalZVSERvWDF2dWpFdlRwTGVPdEVYOTY2SjQ0aV9MaE1Cdm5ibzM2Ukt4THF4dGRTMU9EZXRWVUV0cWJDSzBSZ2JudXlMSk8waEI0bGFJckdQYmRCb1VyWE5YbE0yTl9adExFbUVKQjZxZ0d4RnhjYVhSNWx0VHJxUERiMWtYeFZlSUttMENFMU8xR2tuWVZmUQ?oc=5",
+      "published": "23-Dec-2026 14:25 UTC",
+      "published_iso": "2026-12-23T14:25:08+00:00"
+    },
+    {
+      "category": "India",
+      "title": "Manufacturing Momentum:Building a Self-Reliant India",
+      "source": "Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5",
+      "published": "23-Dec-2026 14:06 UTC",
+      "published_iso": "2026-12-23T14:06:23+00:00"
+    },
+    {
+      "category": "Geopolitics",
+      "title": "Railway Ministry sanctions three new projects worth \u20b955.6 crore for Mangaluru Railway region",
+      "source": "The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVGtDNWlZMGwwdG5ZbllidkZhTVdndWxlV1Vob3ROUjhTczNiaWx5LTd5UlZXV1NSQk5kWDZiZktwbDVEUkI4dUtqUWpHRk9zREJUVGdoQUhUWkJicE9ON0haSU5kMWZ6VGpJQ3o3dGRVZWY4RUZNYlVqU195MFcyaXJQb3gwM0t4dURTRjV2Mnp5OXVFQ00tQXo2eVo0VFZiMnhpQTRIYnBwdmRWLWdJWVRJcHB3NFB4U2VISE5qV2c2aDl4ZVhjcHllTEo1bFpmNjFtWHQ3RnZLcDEwVXdWa2E1TGkwNnRzY1U4MmRR0gH0AUFVX3lxTE9fSmEwT1VESzV5cXJNVmhuWGVsVC1CQkFsNEt5Q0h4ZUotMzRoMkFDMnZUU1BEekVFLXJkcGJoc00zWmFzM1dpYVBrVHpSVlV3V1NURi0ybl9QTHBqWGJiNzZ3TUZ2eGNHRkNoUENYei1qTndDMHVxdVF5QzM4UE1iTEtUSlp3MWhodlB4RUN0UkJDTWlhbWNVX1g5ZGZhSjNrRmxnbzFqb0hnenN6a0hra3hKeGgydmR0ZkVLX0h2LXVyZzV1Z2g5a2gtTjRfVVdHb0tkNF84VjRQQnNJN0V0bDRnMVFCTi1RWGxJRXFJNlgyOHc?oc=5",
+      "published": "23-Dec-2026 14:04 UTC",
+      "published_iso": "2026-12-23T14:04:38+00:00"
+    },
+    {
+      "category": "Finance & Markets",
+      "title": "RBI rejects bids for two T-bills as liquidity crunch pushes yields higher",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR2VQSGtRWVdJeklZV2xjZHRaXzJCc1ZwYjNpM3JFbXJUYXljMlJha084cm5iaHVRQ0VObGtDOXVRVFJoSVhDOHc3MHp3SXJtTnU5Rk1OZ0R0QUtYMU5mX3ZPRTNpRjc5cTRBdDRFbTlqMVY3SlhZamh1ZzFQRHd4RzRXRnNIT3k4QzFzSGQ0ZGlOYXpOM1RWcDlfc3ZMalZzMU83M0hxMFNIbGZfVDB2amRkN3lEeGl5b2pkMVhiTTdDWDVwTnpfOExBQ1c3UkpSTW4zT2lOUdIB3AFBVV95cUxPejlEZC1sZExpbnc3TmZ5dnFYZWd6TUlFM19NMzBPRkhiTktDRlpMczlGU3otT0NlbXA4Skgxc0wtOGN0UTJSM2x2MkxCR0RUbUM5b2dRaVl2ekNNc2VtTGRLVUtDdUU2M2xuY0EzR1NIOU8tTFZieldTbGlUQXh2Z2R2aWRIbkc5MHdsLU5kcTVfRUlVakVmMUs5dks0U2JDaDh3RnZPMlk1bHZaNnRuZEJGZEEwT1AxQ2xXVFJyUzNNQU9SVHNYYzZVVDRHS0lhOFhIMTVpWF8xN3RI?oc=5",
+      "published": "23-Dec-2026 13:46 UTC",
+      "published_iso": "2026-12-23T13:46:44+00:00"
+    },
+    {
+      "category": "Finance & Markets",
+      "title": "India trims treasury bill sale as RBI rejects long tenor bids",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNTlnYTlOTE9VUlNLNTBReDJQMjZPcXM4OWVHMG0ydzA2TTRzWURUQnpFeG5GVi05UkJORWRGZ3N2aXJsWnp0NGtKWkRhYklFRi02dkY0ejN5bG43UVh0SWN0OGpJdElHcUZfMWZROWJsanVTMTlSU0liRndvdFhaQURjRE90eURGeVJVNW9kVGlBX3FubjRjX2JSR2l1SDJONE1xQUYzY1hkUHBZM01pOHVoMzI5TjZ5b0FWS2dHUU1OampsM2JwNTFZalRxYk1qUGfSAdgBQVVfeXFMTmY2V1FsVTFEcWxlaktsY1lJT1pGQ2xnZXZ3VHR2NzJWOW9CeEhXZGwyMngyamhtMk5ZaDR0b2RsTzNYWmF1RFRTcFdTUm9hbHlVRUM1WFp3YWlpQ2FBaV91RWFMTy1xTmZhYVNLaUdKWHN0ZDF2dGFvQ053NVB3WHJIcXJwYmVtWXNPUFNHbTZjV1N1RVpGZ1hjaFY1V3E1aFB3eUpOb0hOV3gtTmZIQjkzTk9KSWtwdnNvT2M5ajhob0hjYWZ4ZW51N05qQzJSUloydkJvWFJ5?oc=5",
+      "published": "23-Dec-2026 13:44 UTC",
+      "published_iso": "2026-12-23T13:44:08+00:00"
+    },
+    {
+      "category": "Geopolitics",
+      "title": "International Fencing Body Pushes Back on Russia Sanctions",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHA0UTF3RmJ4eU5URVJDNG1nNThPTXlJdXZrTWpYSnRMd0NCcnZjMG82czhIWWxtQmZhaVBqVldmVUlNdjEzbFl0T240UlVBVmkxeHdaWGRDVXhIVzBMOEIzQVB0ZFhqVGpzOUpwMjVEb0EtV3RVOHBYbUgwTDhGS0FZMDVvZ1hVdWc5TkNXRWZNT0ZUUENMVkJoNA?oc=5",
+      "published": "23-Dec-2026 13:30 UTC",
+      "published_iso": "2026-12-23T13:30:00+00:00"
+    },
+    {
+      "category": "India",
+      "title": "Why was Naman Dhir fined 15% of match fee after India vs Sri Lanka Rajkot T20I",
+      "source": "The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1d4cERNV1JsR0ZwQlJYOV94QWEtTEdoTDYwSDNoaGthN2JSY0FGWUVpcGxGZHd5Z3pPN0g2dVplbGN6OFpjSThvVWZaOVppdGZYQTlhSThLTXg2cGRWRVM3Q0dESlBYRklneEZUaVNfeGhLSVY3bm1XWGlSNk5GcmpudVc4UHRKdzJsNWNwV19MVkN6a1dpcjEyUFlJNGFZTkgtSkpZWm5RWS0xVndXTEFiNldHb1FlQmo40gHCAUFVX3lxTE9sOTdUQjE1NEQzMFQ4Rjh3N0dUMExYTEk1XzJHel9yWXdMVXhQZkhfTk41dk1hdUU5enQxam9ZU3dZdURfUm5BLUpwSjFZTjhHY18tS2Nwc1NIZTlfeXV5dFVWVG9oSUVibUNheEdhdVM3emlwYy1UalhJRy1PNlpnN1EwTzJFUFJySC1PMkpRSlRmaENQZ3hYSXJET3BaZ0JuVkU0N2V4OE0zMHRSaWs0dERmVmNadWVGdGcxM3FDek53?oc=5",
+      "published": "23-Dec-2026 13:29 UTC",
+      "published_iso": "2026-12-23T13:29:37+00:00"
+    },
+    {
+      "category": "Economy",
+      "title": "Air India Brings Premium Economy To Mumbai-New York Flights From January 9: What Changes For Flyers",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWjlsalY4MVVsbUVUc0MtbUZVSUppVVlpdDRxVHl1UkJYNC1SNHFmZWF2OWw0d1R2QVVHei0wME41bHQ5c3hvZDVKWHZ6MkQybW9hVmdxNERnTTBtWDRpNEdveF9PTkNRTnRDaXBMY2RrdTVHNVNrcnJrTjZOZXZRQXVhNjdxb04waW5mN3RIdlVmbmc1aHRWZjF0RlJDV3lmaGtvSmFxQTJuYzNKYzAxeEdzYTFOWG5oR3RndXdvNlFSZk5EZ2NCNmlaWkNIRTYzZkQzWE1FVkp0aEVETUdkSFNjdlNsejlyMmJjVTJOUzJXd1RZOHfSAf4BQVVfeXFMTXpOUXIxMEtwbXZTUFJhUzVGTllKa2RYcE4tSXNFSnZreEpnU2xFUDY0T0QzZTNpeGZVZnpLZW5zWWhaY1BJUW1xMzM0NlJVWkdTTjM1d2ZlR1RTQWpGTTlleklWMW8zZlJSMzlSREFDY2M1eHhpOFhMRW5wTUE3MzkxeTdNb2FJSk5oTUZYWGF0N0xQR2Nmd1FHWGtJckFkRy0tS0xKVjNGWW5kYjhxemJEYUNybXQ5cHVYWC1sdjZ4WU9nLVhyQ1dtRm1yME5uVzhIaUxjYjFLeDZaMUJqaUNnQjE2Q0MxSEhhOTRWckJCZThlRGdFQTk4S2NzR0E?oc=5",
+      "published": "23-Dec-2026 13:00 UTC",
+      "published_iso": "2026-12-23T13:00:02+00:00"
+    },
+    {
+      "category": "India",
+      "title": "Affordable and Accessible Healthcare for All",
+      "source": "Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UUjEtcWZkMHdlbm1qa1RKQTlBbWRHM0x1SVZfSlkyTllRWm9hRHhSNE1xRHJLNXZ1b2s1dlp0OHVSaEFIWG9UWUduTXJJbmhVRm9rMndZSjhkWW5INlBkY001RE9RNGM4YWpYNFVzNklUQmptNldQag?oc=5",
+      "published": "23-Dec-2026 12:54 UTC",
+      "published_iso": "2026-12-23T12:54:32+00:00"
+    },
+    {
+      "category": "Economy",
+      "title": "Global shares rise ahead of US inflation data as AI doubts linger",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdm9qZkV6VUFGSUhOVkwyUl9sc0JfajlhUHVLY1psUVJHYy0tbTdvX01SdVFaazVIN3lpVXRqdzhzc0tkMFl5ekZJQ0RIOGNIVmFyTXFWTENEeWloTlZhRFpyblpSTFBGaHRWbldyTmVkZk43SDJHdUpuTC12Tk1QWjh4N3ZqSVhCeUFfSldwd2UybHNvcjhKUERXaWxyQXo5NTBScVlfVnNsUDJsSWNNM040MGh5WE1fcEVtZ3B4ZFBSVTdQeGVleFZCQXM2eFZq?oc=5",
+      "published": "23-Dec-2026 12:39 UTC",
+      "published_iso": "2026-12-23T12:39:08+00:00"
+    },
+    {
+      "category": "India",
+      "title": "India, U.S. and eight other nations sign declaration to safeguard AI supply chains",
+      "source": "News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnlfSzQ3dTBZNTFrbHdBdzV3MGJLUEt5NjEtczh6dmsxek94ek9tS04xQWdaRHM2eXY5WTgxdHhoTGpDMkVPRUdPQXluZVBKYlUtSldnUXlTeXo5aE81bE5xS3lTN2wtakJyNFlXSDNRUk1OOGZkUmtJa0NBQk1FV2hzSWZvY3FzWXNVZkNXc2VkR0Y0eVFPWTJuRk5KSzJ1ckU3VDNmblc3QQ?oc=5",
+      "published": "23-Dec-2026 12:38 UTC",
+      "published_iso": "2026-12-23T12:38:49+00:00"
+    },
+    {
+      "category": "India",
+      "title": "Railways approve weekly train service between Nepal and India for convenience of pilgrims & tourists",
+      "source": "News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ05DakhVZkUycnRkQXRMdTlYWUZMQUR4VDFKNzBwR1paa0lVaG56U1BNSzBZams3cXRSeU9nbmw0dERPMV8tU01CQ01BV2NZS1V5U1JoWFRuSnBYX2hWXzFDMEk4TVljMElqbDZuOUo1N2hmUTJ6dlA0SERObUFjR003WEdFV29DMGxyWndPT0lJNVBJREpYYXEtMUY0d09WRVhDUEM2ZlJoRF9LTmh5WHdZMXZtMVpkcmZfOHJtVXdfQQ?oc=5",
+      "published": "23-Dec-2026 12:34 UTC",
+      "published_iso": "2026-12-23T12:34:56+00:00"
+    },
+    {
+      "category": "Finance & Markets",
+      "title": "12 years of Jan Dhan: How India\u2019s financial inclusion drive has expanded banking access, security and opportunity",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcEhXN09GVzA2NDhvOWpUVE8tOFdIVFp4Y3JSanRNSWxTaXhvQ1o5VUtFdzhaTUZUTTlrVTJIanlmVVpEYld1THlVV2kzX3VDdTNjVFVfbTJ2ZDZpa0d5Y3NiY0tWVTR5RUpubUNDNEtPd25pdTdfT1YxVDdFMTRtOTJzSXhiOWhaSXhHUGRvVGlLeDdFSkNWUWxFVDFGNmRXQXFRakYzZjQxazltSUxjMlZoT1RXcmIwdmppZUdEUVBZUWN3UmlWUzA4ODhPTmx2cXc?oc=5",
+      "published": "23-Dec-2026 12:30 UTC",
+      "published_iso": "2026-12-23T12:30:39+00:00"
+    },
+    {
+      "category": "Finance & Markets",
+      "title": "Stock Market India: Sensex Climbs Over 600 Points Amid Positive Global Cues, Nifty Trades Above 15,700",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPaHNuOHIzUVRpWmJEWXhHUE5OeHctSThwcmk5WXVoNHpvTm05V3dyWGJ6cDVkcUM4WjF6VkF3SXZoRDZFTUZhTWJuUEl0cGlTMzdoWFdEcmVSaGUxU0tuQm9BSVRWWkg2cHVzLW1yRUtlVWVIVWxQdkV0NUE1dkF4bFpnVDlFZWJoMm1wVGdqclRJSEQtekxDVmNuY2xqNjRYMzVza1JvbUNCanVyQ2diVDBUT0lQN1QtbzFkM01qV25CVGhJREpRU0VaX01kSTdlZTRzd2E2YUZyQVI2ZGNqZXR0emV5NVRjODF1TXJJMlhNT0pNYmVMRFhDaHN3aEUxZUhJ?oc=5",
+      "published": "23-Dec-2026 12:17 UTC",
+      "published_iso": "2026-12-23T12:17:52+00:00"
+    },
+    {
+      "category": "Economy",
+      "title": "India\u2019s new trade deals could lift key sector exports to $63 bn, but Rs 45,000 cr influx needed\u2014ICRA",
+      "source": "ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcEZRTDBCTFo2RkhLTHhWMGpraWxLQW44bXRyWGFBSGFSZ2hsb19vYWJTUk80eXo2V0w3Y0VaSVhNYnpTbWIxLVlSM2VqaUJoWHU0c1Q3NDVXTmRzb2k1Y1habk1Vc2tuMnpVSUd1UVNjTlg3LTJyWnNKX3dQdkRKR25EeEJiX3ZXcHJpRDhqZlM4TzZTN3J0UUU5UW9WdjFBV3djQzZRcmlRNXZkOVVFeHJpWEVPZkttNVpkTldBM0Nxd1B3MW5iQ3ZDS2hHQdIB0wFBVV95cUxQWktFQ3RwN3Fwakl3Q0FVRGF4bEl2QWt4RC13bGpwMGl3Zy11YVd3dEwtZmVZVzI2ZVJldzNnck5yRTduZjVYRWRHeGNRenJZWWxraUtYVW9OUkg5VEx0VE9tc1M0ekgtSzFLTnlNTENBZ1Q5ZDJKY3BnUWlnUzFvZnVaNzlMXzFHRFpvMEhqZzJYTFFaZjM5eHhoNVBUSGUxVHBKVmxET0NpeWRyLUhiR1FrNHFfRnczTDg5MU1xazM0TzQ4WWRaWGFDWTVxdUFTWTVJ?oc=5",
+      "published": "23-Dec-2026 11:44 UTC",
+      "published_iso": "2026-12-23T11:44:41+00:00"
+    },
+    {
+      "category": "Finance & Markets",
+      "title": "UPI: Transforming India's Payment Landscape",
+      "source": "Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZTTVwcGhBVzIyQV9jZzRhUnJ5MFNFNEdjV2JrUHhKbWxlbHdyTklQeTBFVnJTRVY5N1ZUbVRfNFFYeHVxRlBObnlmc0NodHlvcUkydGI3S29sazdFZFUyeEdzdTBCZ1BKU3I2NzZHMm5DWldVSUNB?oc=5",
+      "published": "23-Dec-2026 11:33 UTC",
+      "published_iso": "2026-12-23T11:33:34+00:00"
+    },
+    {
+      "category": "India",
+      "title": "Flooded tunnels prolong agony for families after deadly India mine blast",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTZJZllvSEt6Q3VxMFZiam5BWFgxUTdUU1R5dWxzUExDRmUtdW9VMU9Ec3BiajZ0VHhMOHBPNDYtZC1jT2QyWFpSdEc4VUtSVmY3Q0FIVFcwZ2JSWUp6MDZmOGJ6aTdPc21mSi1sM1VMcmpLU3c4NTNlbS1UMW5yblF0OW15TW1qcUxvLXc5U1RPTWIwYjhEdy1MWmRfd0dhUHIwS3VtX1lNY2JIQXNOVGFRc3NVM0E?oc=5",
+      "published": "23-Dec-2026 11:13 UTC",
+      "published_iso": "2026-12-23T11:13:32+00:00"
+    },
+    {
+      "category": "Economy",
+      "title": "T\u00fcrkiye's economy remains resilient amid global challenges: Erdogan",
+      "source": "TRT World",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54NC1ycnd1aklXYjgwSWYxZWEtMkkxeGM3WklKcWdmTVpJTjFyWmtEOGlvR2o1M3FRT2d2RjZfMnh2c3lNSWRRZzF2UzV3c0pnNk5VQkFsNVM?oc=5",
+      "published": "23-Dec-2026 11:09 UTC",
+      "published_iso": "2026-12-23T11:09:17+00:00"
+    },
+    {
+      "category": "Geopolitics",
+      "title": "China, Chips and Geopolitics",
+      "source": "Geopolitical Futures",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rSGFzMllfZ1JaX2ltQzk1aFlZRjd4ZFk0Z2dkZVhlYVI3dmpNQVowTXlqdkJUb1lSREV3bm1KS05keDYzcWJaNDIyTW1MZ2dyUDB5NWgyZTc0Q3JFb1NrVUc5bFN0amNhNFU5NA?oc=5",
+      "published": "23-Dec-2026 11:00 UTC",
+      "published_iso": "2026-12-23T11:00:32+00:00"
+    },
+    {
+      "category": "Economy",
+      "title": "India and Georgia discuss strengthening cooperation in fields of economy, education and culture",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kbmdobWdlc25pZkFQWWhTbEY5dWk5VERyeXoyYzVOX0dFTTdWR2pocC1GOHRlVFhyZklJOGhDSC1KRXpJb3hvNzB3?oc=5",
+      "published": "23-Dec-2026 10:52 UTC",
+      "published_iso": "2026-12-23T10:52:27+00:00"
+    },
+    {
+      "category": "Economy",
+      "title": "Sterling Near 20-Month Low Against Dollar Ahead of US Inflation",
+      "source": "Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObTRxUVJudi1Wck51b1FRSk15VlFtN0V4NGZmMTZ0U2lmb3VtNWdIdmRHc1gydG52U2xRUS1PckNpQzdRRF9wWXZzLU4ydDlvM2tpWm9XNEI3MHpyaVVndHdaZkQySC1nNExTelB3UGcwSW8yZjBvaFNtZzJBQWxFR24wWWx1akRHY0ZCbmJrUlZ2LUt4VzJSQTdLRmo?oc=5",
+      "published": "23-Dec-2026 10:46 UTC",
+      "published_iso": "2026-12-23T10:46:35+00:00"
     },
     {
       "category": "Economy",
@@ -64,12 +280,12 @@
       "published_iso": "2026-12-23T09:36:26+00:00"
     },
     {
-      "category": "India",
-      "title": "ADDRESS BY THE HON\u2019BLE PRESIDENT OF INDIA SMT DROUPADI MURMU ON THE OCCASION OF CALL ON BY THE OFFICER TRAINEES OF THE INDIAN REVENUE SERVICE (CUSTOMS & INDIRECT TAXES) AND THE INDIAN NAVAL ARMAMENT",
-      "source": "presidentofindia.nic.in",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVjdiNjJ6eWREY2drdzB2MjJqT1RHYnNUbWV4WURIZGhwWXZzV2I3dHh0c0JJcUd3bUN3MENnUk1SNWw5cnNHRVJsZ2VGYVhTeDJwMVBDTzRFbmVYeTM2dmFmcjgycFZXT0RLN0x0Z1psZnp6TC1WcE9POE9xQ3cxdWJwNzNHVkk2dmJYa1BsaXVXWTAtcWZPWUdTbVlKZGh2Nm1sZXRydzJEZVd2bWtWUmhiU0RnT1hjcGxZMUJlQ3cyWmZoTGVjMg?oc=5",
-      "published": "23-Dec-2026 09:25 UTC",
-      "published_iso": "2026-12-23T09:25:25+00:00"
+      "category": "Finance & Markets",
+      "title": "Indian Bank Internet Banking Outage Enters Fourth Day, Leaving 1.2 Crore Customers To Rely on Alternative Payment Channels",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMy0zdzBZWVRiVjNBMF9qbVExaUJLa3lBdGxWdmxhUTJ4a0hJazJTbjlFRVRLdlFsUkFwLVBPUG1vOF9TSk04TmVRcEFuaTNuZTBkYkNkaWpGaGdielh1UmoyTmxUTWotU0pEYV9EemNRbXB0NEt3R1FvVDFDWVpMaWlMdi0zRWkwOWNyRV8zc2tSeG1ZZW5DbXlRemJIMnA1dzZ5eDRLR3FPQ1k2VDVNNDVhNlJ0N0VtakN3RWxQbW9xaFVpdEpIdEJJaFBCYWpZdE1fQUlHbXFqWVZESlBZRFBiQ24xZFFxcE04bFhkcHI?oc=5",
+      "published": "23-Dec-2026 09:20 UTC",
+      "published_iso": "2026-12-23T09:20:06+00:00"
     },
     {
       "category": "Finance & Markets",
@@ -78,30 +294,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNS1FVzdncEFlNzRKMzR4Um1JbWFZVV9jbzJCU3dsT1UtUThCR19LVEVuSDBsa3NLV0ZfbHBJUi02TUtpYXF4WWE0bnVTVlBjcnVWd1M3bzdidnN6MkgwQm56bHBLaGI4ZWxOVWo3N3BTTTZuMDFWTkVrV2tjLW13ZWhWYzAtNXYxcjdsM3RiZ0JvaWNwZno3cHh2S0pVSUc4ZXdJZkQtWGQyTW10VmFRX0ttbk9JMTZ2elpMNlZ2NTUzR2ZsMk1BRWlwTWg3cXVSSE5Z?oc=5",
       "published": "23-Dec-2026 09:17 UTC",
       "published_iso": "2026-12-23T09:17:46+00:00"
-    },
-    {
-      "category": "Economy",
-      "title": "India Post Payments Bank Failed Transaction Complaints More Than Double In Two Years",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdXFWR0NLOHlscjhFcThWdEhEX3Z2NEF4SFlaR1BRX0hpX3NwUFhNUHVJNXFLTWhlaEI5SndYQlpMRWNacXV0MlFhbGV5LWp4R2J3S2dEZjliaHhuNzJ3UGlJZlBqYWR6ZW5QUENaSXVpTGc0elFiLTZta3o4b3dNWVBUaTgzeXktNmF2bFN2NFJfejdqRktET2JFZnZnWVRsamxaLUNWd2hZZnFDQ1RteDhVbE44UUd1Ull1NlBwa0RFS01PQjI4?oc=5",
-      "published": "23-Dec-2026 09:07 UTC",
-      "published_iso": "2026-12-23T09:07:38+00:00"
-    },
-    {
-      "category": "Economy",
-      "title": "Growth or capital protection? Where should mutual fund investors focus amid inflation, rates, trade deals and 2027 polls",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZnoydi1KTWpoeEhJeUlZTzNVV3dvN3kzaXpJamt6T0tHZFpSMlI0M2hReEllQkVkSVdVMzQ3VkZ6b0R0X3NYa1ZSLS1tQ21JYXd0c3R0U19zWTlOSTVJREV5V3JQUml4dEJ0RGZlRG41YUdRMHgydlJTeXFtNW5FdTR3TUhabm5meHFCWHBpNVZtU2owcUROMXZRWUpvcFoxZmw5aVdBQkNzeEFXVWtBMUc2UWw2ZGNzdVZlM2h5eEZwT3pQcWVXeWxxcTRPdDZVRTl0eGh6SlFCQ21DdDZ2bDd0alFmSlVTYUh4WExJbDhfb21lTm9US0ZEcTBubVlsbmV1VmY2elVYVkx1NHZORkh2UdIBmAJBVV95cUxQMjBldzhpeEZacmhPZURyZWtMdWh6RHVvZnBvMC1velNBMW5GdEZIWnJfOVB1aDFXSUIyRWE1UFYwazVETVZac0NFTlg2VDF2RWV1bVM2MVlWaXNuOU1uQzRWN3FEdEJhMmJBWUNzNW1sRXZwb1hYdmMzRlJEY2JTUWg5ZnI2MWRrMlVkaGlSNWJQOW1UeUZacUh5S1lXYi1YOXJNZmdBVmNBeTNlV2NmNGRVb0JlNmhhaHBnejFlbll5ckhkV0V5VHJmUUd0MnliWURidUU4d3NJSmg1OG16b2FBSU5MU29LZDZuU3gtVWhsbF9OYmNxOXNpNHROc1NDc3NFdmN5YjlBVS1NZUVVZ1ZTa19BQjJC?oc=5",
-      "published": "23-Dec-2026 09:01 UTC",
-      "published_iso": "2026-12-23T09:01:00+00:00"
-    },
-    {
-      "category": "India",
-      "title": "India Emerges as Third-Largest Arms Exporter to Europe: Defence Secretary",
-      "source": "News On AIR",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1k4UzY5a3RHV01oMGw3YnN5eUktYVNFVWNjTUdGSERsT0hGLXBNX1dPdV9iNmV2M2R5WVZpRWFTYWdfNjdyUTl6UTNWWUdhOS04b1E3WldKbWp5QjlOVV9iN3BkMmMyWG5PNkwxZG8xVFRxTDJUM2RMdEtQMUxjUTZBcE14WUp3TmZlWkhfTkJiX1liWXV2VXdaZThCUGs?oc=5",
-      "published": "23-Dec-2026 08:56 UTC",
-      "published_iso": "2026-12-23T08:56:37+00:00"
     },
     {
       "category": "Finance & Markets",
@@ -128,54 +320,6 @@
       "published_iso": "2026-12-23T08:25:57+00:00"
     },
     {
-      "category": "Geopolitics",
-      "title": "Keralam Cabinet sanctions \u20b943.03 crore for payment of \u2018pravasi pension\u2019",
-      "source": "The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkFqOFJXZHdQWEZlVTcteGVtUngzQTlYeEh2djgtZDdmRDZBeXJzb2dCamd4WERwRHFJSlM3N3lXcHZ2Y1RNNkExY0lvRDIwMHNVUWJOYjlVaERiRm05MDRxR0RUR0IzMUJTOHp0R0pfZHpsMHZwTjB4VDJPb2VJMXdfVW9TYkg3RjdZdVFNQWxIbXVHc2JMbklhZUg1RDhpbEtnWTVRRXZ5REFvVVo5MEdKNk5PbnZ3YnJqRnd1cEdFOXJLSjdqZkROSVdlZ9IB1AFBVV95cUxOaEVmNElyWUZnUjZzWHBYcEtVOWFfNEtvelpkaDVZMjlTbFhIV2FONTYtU3p5SklTQ0d2cURtSW5lVk9WU2gzUjNGbDB5b0lTWUtmWTFCMVNmWDNpS1pNQXhvWVE0VVJMNWlfeDRIbFJsY2hSUVltYVBPRmRDOFA1Zl9wakJXc3FuNklOemR6cTY0ell3SmVlRWNtWjhJS1hYX1dvbWVaSHNMY19FSkZDSUhKbktNTTZTcnN0aGw3dDBhd3NpWHZja09XdVVZa2RpbU90Vg?oc=5",
-      "published": "23-Dec-2026 08:07 UTC",
-      "published_iso": "2026-12-23T08:07:07+00:00"
-    },
-    {
-      "category": "Finance & Markets",
-      "title": "India's Syrma SGS Technology gains after SBI Mutual Fund buys stake via block deal",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaHFqc3ZYZmVvRlVVak9zOWx2dmVlTjBZTmx1bTduX081YmFTcFNIR2JwZnZQSXhpM1ctVUZQVlZKZXdPb1k5VUEzczFqOEwyRVE3WTFOMnJ2b1RvbXFiVVJyV1ZTYnFJLUN0ZnZ5eVhteWl2XzRqZTBIaUZmcVNXZHdxSXNvSzNxR3I2NW4tUjRaS2RrcXc5VS15ZWRiWHJqZ3dXd2FMcGl0VWVkQll0d3o5YURiZVByaVJkdnNueC1mdXhYTThQNmdFcUp6dS0zR2ZYankxR25IR0F3OUQxTExrcExCbE0?oc=5",
-      "published": "23-Dec-2026 07:46 UTC",
-      "published_iso": "2026-12-23T07:46:06+00:00"
-    },
-    {
-      "category": "India",
-      "title": "Nokia's former India head Tarun Chhabra to lead BSNL as Chairman and Managing Director for three-year term",
-      "source": "Fortune India",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLVVqRTdtbXdLa1d2ajF1M1U4ckRUbGNYRHZqTW80ajVTQ0w0T2hDandUM29QZWZOeFpCV0ZHdERLaUQ3TU5yWjdBdzRmSDhIV3UyNkJzaHBoZ1lVbjhycW9yMTUycVhtTGZEd3JsamJsTVdoNHdKY3dDa2hRVWZNRXZnQXJiWk5rNDRpR013cHpka2JIUzQ1N2xBZHFwN0lfUjQ1VXJuTUhGNXNoNXBObE93U0VXcXBaR2VIc1M2ZmowSW1DcnpyZ05zRlJ5QTVfcUl4ZVpUdEhsOVdseWxaYUQ4aGltZlFqMll30gH4AUFVX3lxTE1ZN1dNX004aWk4VGM5WmlRSGFlaGhUX240b2ZYVVBPQnZEOFB5NkQ0dGtnQno3dHNYZkt0WjlZVzBKcjFYcmNEYThzbm1BQW1GbVJVQk1LNGl4a3FHaXFGdlR2NTlrVHh4LU5lLXRtSEliREgyYVA0X3FzdFlVRWM4a2dEWEtVTmR5MVZCRVgtbG1Xb21VdGtfMFJWQzJTbkF4UC0yRWp0YWNnMlJ4bkEtdzFfZHk2NVlqN2gxRVhEaGt5SDFiMkNTcGNucUpKd0FlOEVDMFVvcjFGd1RRcV9naEo4b3NFSVBYZWdFb0p3bnNIcFU4WjhR?oc=5",
-      "published": "23-Dec-2026 07:41 UTC",
-      "published_iso": "2026-12-23T07:41:18+00:00"
-    },
-    {
-      "category": "Economy",
-      "title": "US Dollar Near 21-Month High Ahead of US Inflation Report",
-      "source": "Global Banking & Finance Review",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVEVFWE93SlpqYk9fWEpqWEw2UGZwVkZWUVpVbFdzRHotWS1pLTBUSmZiZU5yVUUxUjQtc3AxeGpWbk43RGhhYWhIQndMSnktSElGdEdGTTdFWFVmaE5HclN3WWJVbXNid3N3c3VLSGR1WGQ1SHEyU1dtNHZ2S1JnbEdDSm1QYU9oQURqWXBQU3djVVNBLXd5UzJzTVJJWkp6?oc=5",
-      "published": "23-Dec-2026 07:40 UTC",
-      "published_iso": "2026-12-23T07:40:38+00:00"
-    },
-    {
-      "category": "Geopolitics",
-      "title": "Conflict, drought, and funding shortages put three northern Jonglei counties at risk of famine",
-      "source": "UNMISS",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS3dqUk00ZWJad3VqY0NiRGJiSWlQS2pwZzE5NFJJRS1NR2ktZE04ZFJyUVVROVNOZVVKSmtjVnM1alpjT0J4RGZmUzhqdjg5TzZSUE1TQUpZMUlGMnJha2ZhV01MUXpwcG10aUtnVE1URjE3U0pTNmNINUFSVEMxaVRNRXdLZzBtcTFHR0NPWmRIRVlfM2E3c0IzOVhxVENjUXFwNDRWZjg2cFhIekx0UTl2REk5SjZVQVZXR2V4aXBJbXFtM011MDlR?oc=5",
-      "published": "23-Dec-2026 07:39 UTC",
-      "published_iso": "2026-12-23T07:39:11+00:00"
-    },
-    {
-      "category": "Economy",
-      "title": "From Grocery Bills To Home EMIs: Is Rising Inflation Putting India's Homeownership Dreams On Hold?",
-      "source": "Outlook Money",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFBjYmtSclV3QkR3aHR3dUFhckdXVU1MQzhWS2RuajhZbEhxcGtuaXNCbU8xdVlpcmYwUlVBQjFLdkdYUXltWHZGVE1kLWc1TW16aWpjeHdxOHRQclE2TXQ1Tm9rWm1UUWc0R2dxNFNabS1UWTl1b1ZFd24tT3RndmtTZm5tcFYwYVQ3UjRGbjRNQTRjdjZkcjZRc1dxakhISS0zd2FIaXRxRXdVSnVYc0phZlV5UmpLMVZUcThRak15X2lsRXBSTXk4RnBZeVNqaEl0b1dOalTSAeYBQVVfeXFMT3ZtcGFNQmtnNkxSb3RtYzEwNV9saEpGNjQ0M2QzckgxaXZvUnY0TFE5NVdOdmViOEdIN1ZZcGtkcFlHQUtGN0ZXQktzR3R2ajZDeWo4MWlVSko5bkREMGsxZVhqR2pIakhrSzU0MlJDb1dhMlZNeUNSVlprczJVMjBtc0lBNnRCeEJEUHZBdUJNM3l1RFk0dXFIUkN3eTVhZXl6ZVFWUzZnUDhHMzV0d0xEQi1ySFlPYVo3U0NkYU5YTkQ2R1ktQ2tPeklGRjVRQ0w0OUhURFdpeHRiSEVXbGhGNHg2ZkE?oc=5",
-      "published": "23-Dec-2026 06:59 UTC",
-      "published_iso": "2026-12-23T06:59:52+00:00"
-    },
-    {
       "category": "India",
       "title": "India announce strong squad for home Zimbabwe ODI series",
       "source": "ICC",
@@ -184,36 +328,12 @@
       "published_iso": "2026-12-23T06:50:45+00:00"
     },
     {
-      "category": "India",
-      "title": "Mercedes-Benz GLE, GLS facelifts India launch on January 7",
-      "source": "Autocar India",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEtEQkFtUFhaSzBLRjNVVzVUcksyRHdXQkt4cnRKUWUwd0pwREV0dDhRem5rblNhc24zVVdYdk9SYnMzenhTbExOamFjXzZaNzUxZjE2ZUh3RWhBQXhtQWZkcUNzV0NJZjNHT19CVDdwLXdOUHF5YVp1LXVuQm1mODl1MlE2d19Zbm0tOUZza09xc21vdHJKSDNhZDNrY2Z0ZkRIRtIBqgFBVV95cUxNWXUteU9KaGVwdWZCeTVVY1ozYldQQ19HUWpFWGxGTjdrejBpdUoxb3EtZ05fY2hENnl5eGFjaG1lbEp4UDRUSXVsNjRVNGNuRXpETlBObkdKdzRvOEUtc28waWpIR0hfdzZadTZRZXhobmtlYzZuV0R4ZlUxVDU4QlJYN3ZkZEU2cks5NFJRdXhDZ3Q3RExQVHRCQUFVcC1NSlFXel9TV1ljQQ?oc=5",
-      "published": "23-Dec-2026 06:31 UTC",
-      "published_iso": "2026-12-23T06:31:13+00:00"
-    },
-    {
-      "category": "Finance & Markets",
-      "title": "US Stock Market Holiday for Christmas 2026; Nasdaq and NYSE to Observe Shortened Trading Session on December 24, No Trading on December 25 \u2013 Check Timings in India",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPdTZsWE5uV0NYRHEwVWVUNUhISnl6OS0xaFB4VzMtcVNFOVJvMTluWjg0VHdpUnNjM2UyNG5naldKQlBfNHEybGQtUTBRbFNYZDhYVkQ2eXNYcDFldVpLUTViRjlPOHl6WWIzMFJGMkstSHhSNXdaX0dXdnJjYzM3T1ZxR0hnbjhoNTF2RTBkT1dUbzZtZzVpN25JMHM4SVVxWHBoN051Wk1hVW9IbjdQajBLS1FPLUJpZjlLLW9PelNFZGc2TEt2LTFpdDVBOVVpWlBxWTQ2WmRJRm9MOEM1OFZTQVFiOHFxeENQQ1dJMlZfSE5YR3lLT0pWdUlVMGlVU0YtLXBfYjdKOExoenhxcWJEUjNmSlMwV0hNNW5tS25yb3ZZbUNXMGswXzNHZw?oc=5",
-      "published": "23-Dec-2026 06:22 UTC",
-      "published_iso": "2026-12-23T06:22:55+00:00"
-    },
-    {
-      "category": "India",
-      "title": "Upcoming Jeep launches and debuts in India in 2027",
-      "source": "Autocar India",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYjlwSXFIXzRwZ2t4bkJ4bWVtdWlSTnVBalNYdjVnODY1NjBva2wyeHUwb0xIYmdvNjQ3dzdING9ZeWRKbTdaME5ya0xFQzJqVVIwMFhDdHNVeXpvaEdjTTdvMjJpRE0tY0JrdDFNM3BkdnEzcmFSdExFZUJjaUZJWTduWm9qUHJ2bkc2MzRNa2JzV0ZZc0RnMUN4c9IBoAFBVV95cUxPaUx6dUtFaDNXaUJ2bElWVmRLUnNBdTZneTE5T2NnZEhIRF9zWjNTQnpkRVhZRDNMbUhra21uYks0Z2RQSjZVUmZndE4yTkRpSWFZUEZmNmZ1T3RpZ3Nad3lOX1RYSnkyMU1sYnRadzlYeUpMU0I4enkyaXVramM1eTAxeW5YQ2lFYTNsalFZanBXS05fMERVMzg2V2RZNWNf?oc=5",
-      "published": "23-Dec-2026 06:18 UTC",
-      "published_iso": "2026-12-23T06:18:50+00:00"
-    },
-    {
-      "category": "Economy",
-      "title": "India targets 24x7 affordable power in 2027, but \u20b97 lakh cr discoms' losses pose hurdle",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYmozUlNKWTQwUWJQQ0Q1MkpPeVpQdFEwSVRULVZWbE1MMGFwTUlrRFU1M3lyUVhIbEgzU2tjbm9aZjJMUGJDNDl5WnlTdjdjbjNEVTdGV0p1Q05ONHQ1UGh6UWY5TllrVGcwYTFCRE83SkpuazZTM09pa0UwWTNoa2JNVjFWRkJwOFlWRGwyZ1pOQ0NiWndwZWJ3ek1pdnNHdG9OT2hPbVVLUjJsTnlnZDR3dkthRFNtQktkWVluWVREZEVlLWJnUllHeXdOQmJsZEdBd1E2OGdjX0tJN01ZZzRHUdIB6gFBVV95cUxOOFBxbFV0SVdZT2V2eFBTN3NqeXhoNEtpRTJtRUF3bG1ibWJ0YjJVMnBEUE90X2h1OHlnOFV6RkNFX1V5Y3FnYlZDdmZ4OXJkVXdFZXVFRTA0N3ByczlqTzlhazBGajJXUU5fOW5QMHE0V1lYTHAyLUo2Uzhad3pkak84N29BVWtsXy0yVzZrbWw2eWx5a1dVXzJfWm96UTUtUmhrRFgyMmdxQ3FySHIxUXl2V0hEOWhTbHB6YTZMODNKTEpGRzR2QThET3VabU9GRG9JdU9NYUVkQThTWmVyODAwcTNnQWNPVkE?oc=5",
-      "published": "23-Dec-2026 06:16 UTC",
-      "published_iso": "2026-12-23T06:16:24+00:00"
+      "category": "Geopolitics",
+      "title": "Geopolitics: Global Ambitions, Strategic Resilience",
+      "source": "Teneo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZZFZ2VjdJU0dKeDhZV3I4a0tQUjZfbWNIMzZLeTRuZmdSazJ4blA2ZGtMY0R1b1p0Q1pCY19CNWpsTm9ocnJVVVp6OGQ1c2NsRUtVYW1qU1JibjFfUmllWW9WZVhfNHFuS1YyNTJhUWQ?oc=5",
+      "published": "23-Dec-2026 06:17 UTC",
+      "published_iso": "2026-12-23T06:17:13+00:00"
     },
     {
       "category": "Geopolitics",
@@ -224,28 +344,20 @@
       "published_iso": "2026-12-23T06:05:04+00:00"
     },
     {
-      "category": "Finance & Markets",
-      "title": "India's corporate bond market heads for record December-quarter sales",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR0h0VERBeEhMMEd6MkpXV2ZJQk5HZHFpWkRNVENkSGQ4OXkwMldHNnRyb2FVSDVzbXZ5Q3VjRzVtLVJkQWloRzBEdTk0dllRVzBVb1FzNjZJWTM5d3NCVWx5SWJTNEdmN0JQMDV6OXVLMldnbWxTdEpFVnNmSUNDMHRaTlJ2aDd6RkJFcHh5Rlc0ZFZ4SHIwcGZlck5HVWZlcHJ3QVo1OE03S0RZdElhMjNHZWZJUDZxa2JEM1d3T0lxYk5sSUpDcnNVVFczbUZ3VVHSAdcBQVVfeXFMTmxuYTJDWm9xQTNjb0I2bVNhSUNhREJpbkJDMmkwTzBLemhMaDBEYlBtRHZ0VEp5cVEteF9zQ09jbE12R0lDaWdsbmlia0xEdFJWTU5uUlp4RVYyQV9pMUQ4YmNqbEZtb2xfRjd3OElYcTlWdE5xTHQ0RXR5Y3RZT0tzd256VUU2Wjhmc1d2UDNFMElLbjR0WkhPdExFMUk0TlhQdGh0aTloYUdjUEFBUFBHYVFfZVJpcUZQVGlmc0pSZ3dQYUhwaFBRTHplUldJMzVraXlJMjg?oc=5",
-      "published": "23-Dec-2026 05:57 UTC",
-      "published_iso": "2026-12-23T05:57:29+00:00"
-    },
-    {
-      "category": "India",
-      "title": "India\u2019s Sugar Industry",
-      "source": "Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjJvcE05UHpJZF9wWWFlWkdJX3RHTW9lNEVFMDQwRExtU0ZQajlWbXBfd2VXbFFvTGhyYW50YXNFQWQ3QWhRcDRCUllSSXFDVElWWEV6OXRvT3dqNEdGZXhOSldBT1hyU29KdlZlYW9DRVNrTVV5dF9qVTNvcFoyRXdZMFNvanVKcVFJZ1BGWWRJb08tOHNFTGFzdw?oc=5",
-      "published": "23-Dec-2026 05:47 UTC",
-      "published_iso": "2026-12-23T05:47:43+00:00"
-    },
-    {
       "category": "Geopolitics",
       "title": "Pakistan\u2019s two-front conflict with India and Afghanistan",
       "source": "ThePrint",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk9qVl9XLWdwZ0Z6WHpndkZ5QVgtNFBoNWY3d1Y4SFBUcHpoMUFlVkpLdksxNWZpMXNsMGRrQUpSZnZ6S1BLOE5jYU9Vd1dyZ2ViZkUySmRvNjNtalcxVU5RQlFwOGFMY0FFMnVsSXRXaHVWeWR6VGtqS3VZQ1JkMkp0R05VbnBETzBiNGZ2Qk1aZVFvdE9J0gGcAUFVX3lxTE9QNEVvUXVUT3VmV3BJQ3JwVjFoRGE0LXRuRTNfUW9SZVZsZGVaTGhFU3VrUU5XUC1JU3pSdnRXaXhXYjlIeGpOeVJrUDBaNU1lSU1keHFDQ1NVQlJVeVJjb0xjVHoxWENOS0w5ZFdHTkZaWV9XWF9Nb0w3ODJpOFpnVHhmS0EyckhhT2RQcjBxbjBMYUYxVDJJWHREQQ?oc=5",
       "published": "23-Dec-2026 05:27 UTC",
       "published_iso": "2026-12-23T05:27:02+00:00"
+    },
+    {
+      "category": "Finance & Markets",
+      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03Rl9KSmRaQXQ0R1pJVS14MUdIQy14c19taFNDa2V4dmhBLVB2Y3NqLWZfSmhfU05LYXloeEJDNTdyV01IemVqQ1hwdURMSHNkdzQtd3RjY3U5dkhtZjhMQ2I3THhiaTJvaWtscU1xdk84S2dUS1800gF8QVVfeXFMUGVTQUp3ajRObEpvd3BTWjctS2JPNjRLUUtRLWZyMHYyeExEWVRFSUhoM2VyMTFOMmlEaHZ5VTN1UWZod1RiSTZTZUxyRHZITWk5ZjI3a0U3ODJyRXR0MlJENVJnMWxGQzN1aVRPYXhKMjdiQk1UbVdmbWdtaQ?oc=5",
+      "published": "23-Dec-2026 05:07 UTC",
+      "published_iso": "2026-12-23T05:07:39+00:00"
     },
     {
       "category": "Economy",
@@ -257,123 +369,11 @@
     },
     {
       "category": "Geopolitics",
-      "title": "Why Brushing Aside Conflict Objection In ECI Case Hurts Supreme Court",
-      "source": "Live Law",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWxnbmVkbXMtRTBJN0IzVXJnQ3k3OGE3TS12RzZ6RHFTSzhCQmxTcWxyTjRBOXp6eDdBYTZHR3JtQTQ0MjZXaDNFM3docmxoVm1IZU5rZVNQeEFSTkRKakp5QWZsX1lKQXRsTnJMbldWXzZfZHBSVnN6WUFTMlE1SW04Y3BMdGp3TnJTanNIa01PazVJUEZMN1FNd1dnMzZZLW1F0gGoAUFVX3lxTE1VbDk0Q2cxbmZwLUk4NVFrc0ZoQi1kZ1hJX21DZFZLVGFrTGlLTUpKUlFKSU0yc3BUWDVHcXhpbk5jLVVvaXlnOHcyYlpYX2NuRkptb0dBQ1hJb0dPOG5INVVWRnBhNFExa3dFc1F3NE1PNXRfRE1lQ0hPVWNwVnJzQURXSEVzNGcxdkZjRkItSVo1NlVYYUNOS2k1UEVWWnJhaUpndVh0dA?oc=5",
-      "published": "23-Dec-2026 04:30 UTC",
-      "published_iso": "2026-12-23T04:30:58+00:00"
-    },
-    {
-      "category": "Geopolitics",
-      "title": "Government to declare man-animal conflict a natural disaster: CM Shivakumar",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZm04MnhpR09QMWZ0RzFWMVJFQVAtMWNDTFJMaV9EazZnVHJEUmdsSXBaVFIyU1Vzb19oUHBrc2dSYV9kT25XVk84QmFOdUZPeERTMzN6QnRGZVBadllvSnJMd0lVMkVtUUVzREI5c2dTRzY0VE9PUjhqVEVDaFMwVm45bmJDLXpoTUg0YWxQdTRVWllFZGhBbjhkaUhZa2VFSTVqMHVSZGNOR3laRHdra25fRlluYzQzMjBxU1g3VF9ZSEItSlVndjVtUHJiMm5PSkHSAd8BQVVfeXFMTl94dXBkY1BUWkQxSk1lVzVWRUNwV2NuTDlBQXdiVWRELW9FSUdXX2w1Ml80OWFpOFdOUkVIeHdFNC1zOERPYTg3azhQQ1ctU3VqSnpzMVdSeXk2QjRGSTQ2R3pISGVYalI2T2plRkVkWGQwcU9GWFgtVDNITFFpV1Ztb1BONmNpN1F6M3JUazlpMDdEUVU1RzNOUlhTRTk5N2s3QUZCOXg0Q0pya082ZU1KSmIxeVhQc1gta3pSU25janNYNjJRMFAwSHY4OUt1eU1Yb3ZieFFVSHhmUl9rNA?oc=5",
-      "published": "23-Dec-2026 04:30 UTC",
-      "published_iso": "2026-12-23T04:30:31+00:00"
-    },
-    {
-      "category": "Geopolitics",
-      "title": "From AI to space: Parliamentary panel calls for a unified technology diplomacy strategy for India",
-      "source": "ET Government",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdkVDbjVQT3BSNnFpWE1pN3JkSEs2X3JkbEdYUTJSS2hEcm16RlowLTNqM1BiVW9MbjNfU1JBSDNuWGNyQ0h2YkxWWjE1U082RlJPSkx4SUoyWllsX09FZFY0ZW1ad1RpQUEtenI3d1FWRndFa1ZmNlg1MzEwQW95UHlrbno3QjJxVjlSS2ExTEp2VW40SXBtYnAtSDlKLUJrc183SEF6ME5PYkJ3X1ZJaHU1QlduNVdPVnZmd09WRWRBcmNuUzBfWjRtRk9oLUJoR0JOZDBuX2dGd0tWcG53LXpINVlqSnFCQmlscEh3Y04wT01xN3NoN19qOGIwcVHSAYQCQVVfeXFMTThScmhiUEw0VjlfMUp4cG9iNDBQQWE3elFSQkVSLW5MUThwUVp5OWhpQkp6TFV2MU9jX0lLcW1YVFFoRGFSQk8zbFBrTTRWbVhjaGhsNXg1cG1TX01tc09DTk5namhfeFNvXy1sNTQ0bGc1enZUTlFleG94WllUT0dhY21ZVGJBMkYyUEdkVEpPak1UTlQzb1d3dFU4c25wTUREc20xbjEwQ2FPSlFMaExtUGdIQkRSUWJCRmFBS0NReGxiNFpzd3NpbDEyVGJSZ1FCQll3dk1wM3ZIamhlX3B5N1MxOUtFdGM4VUgyZTBsbl9WZXJyY1FWaXk5RzBNVDBIVXI?oc=5",
-      "published": "23-Dec-2026 03:17 UTC",
-      "published_iso": "2026-12-23T03:17:00+00:00"
-    },
-    {
-      "category": "India",
-      "title": "Empowering Governance through Digital Infrastructure",
-      "source": "Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hQXQ1bVdGeGxka0FadS15dnU2NTJNeXJmdXB5Q2RQLVBwRWlISFlYU2ZaR0R4SklpUGxWbzU3UmpHQVF0dzJqYXA3Z0xzRkIyN2x4RVVkOE9zWk93VE8zRW1SSE12bkQ0QTQ5N2pOYkpfU0ZmRnRR?oc=5",
-      "published": "23-Dec-2026 03:16 UTC",
-      "published_iso": "2026-12-23T03:16:56+00:00"
-    },
-    {
-      "category": "Geopolitics",
-      "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
-      "source": "Mongabay",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzFOcWtYUW02LXBlZEh6QXZLdlNES0E1bzFLVzdTZllLYm16c3JtUy1vWFpPZkE3VFR3SFJiOUFsZ3ktVFdFaEg2TEQ0aWtHNzR0UUlpRXhEQ1Z6dC1KTVR1dU1aR0d0bEFQaU5YeEk3ZF9jUVh0WnIySFdRbXp0N2hDd2lzLTZpVDlKTWpFME9fY29MaFZNYUx4YjdIbHJzQzN3eFhwNXFFTWdGVXBIRnp5MUh0eUFxWWhIZlZZWEZqZ9IBxwFBVV95cUxNb2hFMmhqVF9wdlo3bEVRZFNISlk1bE0xSnFNWl93WU1MY0hQS0xFS0JHdGV6VkZ5TXNnUG14LThQZnNNNER3Qm4tQlFfT2Z0YUh0eUdZNjVFZzhieXFfWE9uMzV1SVZCS1lpVVB1RzYyR2RrZ21QZG12Y21WX29jOGxrMDlQUWs0b0xQZy1MWFN3NVVVNDVRdU1hVmtOQkxWNWFZdXVpTV9Uc0hpQmpORDdYVHVFaHFfd0t3ZGNmRUpVYVpocmVn?oc=5",
-      "published": "23-Dec-2026 02:58 UTC",
-      "published_iso": "2026-12-23T02:58:01+00:00"
-    },
-    {
-      "category": "India",
-      "title": "India's Defence Strength Powering National Security through Self-Reliance",
-      "source": "Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2JCUjlfRml1Rk5rT0dwdnRNT2IyUzdES1VYYm8ycTdaRjMtd29XZ3JGUFZkcllKZlpBZGVWVFZ6M0d4aDBlNVFDNVZZRk9zc1hEUFFoSVZmMnJlR1ZON1hBRG5pd1BvcFVWajVXSWRnaHJmbDdBc2NXUWtxbmNGVEltd3RGSlozN0tyeXR1VVhKQ19MMHRmT3JGMA?oc=5",
-      "published": "23-Dec-2026 01:22 UTC",
-      "published_iso": "2026-12-23T01:22:16+00:00"
-    },
-    {
-      "category": "India",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMUtRcTZDT1FIYWtWeTlFank2b0k5bldCTUVaNFNNY1RRQ3g5bDVYRUNqZV92RndNaGxsQWY5Y3BMVGZ3dVdaN2xYaDUzSmRMYnNaQzJmcXlhTzg?oc=5",
-      "published": "23-Dec-2026 01:18 UTC",
-      "published_iso": "2026-12-23T01:18:57+00:00"
-    },
-    {
-      "category": "India",
-      "title": "India spinner reveals CWC27 goal after frustrating period",
-      "source": "ICC",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWTBtQWVVTHBiaVBaMVoxRHBMbzJNcDNnbFo2UVhBOHBybkpuZm9JbjltYmQzcF9nWTk3ekJxc3B4RXpsYmZ1a0tjMVlMMDJDRTB1RHpCM2hxUXhxbkgyOEdBcTdmWUpucGNuSF9GbnZzQzNod2h2RlNxU2lvTm1MNXN1VFp4Z0x2RWU5a2s0QktSZnZvQnlrZlFWdG9sUHBPQ1VwVkoxVzVwbE90bW5PcURNM3ZIWmF4YjZDQ0hvTU1hRkhZcmFuTQ?oc=5",
-      "published": "23-Dec-2026 01:18 UTC",
-      "published_iso": "2026-12-23T01:18:51+00:00"
-    },
-    {
-      "category": "Geopolitics",
-      "title": "Commerce and diplomacy in oil",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGZHZ24yVEU0MWtRUkxDT2dEdE9MQVNQcVR0Z1MwSi1CZ24zdV94ckIzMFN5ejZ5VHYzVUlxNnV4M05jbXdjbUFsNkp0clhOZmlEQ2hkQ1RaTi04MU5GYlNSdEZuTWhDdjJmYXlZZjV6eUZuS0liZjlLblQwWTlhMHMyT2VjX2VSYkEzRWJCTzQ2eF91MmpuYlNB0gGgAUFVX3lxTE1oVkdiTGtROXBGandJbzRia3JQY1pKcHl5Mjd4c21sWGtJWTVSOEhvcThzZVdENEh1cFdxTW5ubFBBeFFpMTdWQkpaZlZBTndLczhFYWpOQmFDY3NNbUtpMWRicEZQMEhkX1JIel9nN0xhRmlnakNkc251cjA1eFRiQ3I4UmJHc0dNMFBMNUV1aHY2RjZFSHdDS0Z2WkFFcUE?oc=5",
-      "published": "23-Dec-2026 00:30 UTC",
-      "published_iso": "2026-12-23T00:30:00+00:00"
-    },
-    {
-      "category": "Finance & Markets",
-      "title": "UPI: Transforming India's Payment Landscape",
-      "source": "Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zSjJjbWpRUEJuMklGV1RKeWJncGFoTjNQa0hkYUU3Mm9IWGpPMTVxTTlrTm4wcGNKSkRLUlpRRUFWWVBaLW5zME84ZlpqUjlhX25oaEhuVUdzWlNHN2d1R1Bhb25GR0IwV3JCaWlhYzFOSTJoeGNvNQ?oc=5",
-      "published": "22-Dec-2026 23:34 UTC",
-      "published_iso": "2026-12-22T23:34:35+00:00"
-    },
-    {
-      "category": "Economy",
-      "title": "INDIA AMONG BRIGHTEST GLOBAL ECONOMIES, GDP GROWTH PEGGED AT 7.2% IN FY27: EY-PARTHENON",
-      "source": "Magzter",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMjViOWUteU5DY2RkenVLRTIwR21MRFhaQ1hFYjZVN2RkN2x3X0N5eExfVnZWWFZUdlFpb0hBME5zRDJHVjBmQ3ZTdnpkVWVDWUI3cG9rM0ZtYm9ocVU0MmJTS0Rqa0g0M0Rfams5d3cwSFRuRlZhY29hR2dOdzVVdWJnUFczQjRKU094U2xDa3dDc2RiWGl6RUxqUEw4c2pDS3UtR3ZrNVFyYTV6bHNWcEFlOVMyVDQyREhkM0NYMzlyWk5PZ1M1ZVFjLXVGMFdhNDBrNm1sTXpuWS1UNmJF?oc=5",
-      "published": "22-Dec-2026 22:38 UTC",
-      "published_iso": "2026-12-22T22:38:14+00:00"
-    },
-    {
-      "category": "Geopolitics",
       "title": "Security Council 1533 Sanctions Committee Amends One Entity on Its Sanctions List",
       "source": "UN Meetings Coverage and Press Releases",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YZExMM1NGYXlkd3Y0NGZYWnhRT19mQUpxWk9fcWZxUW81T3NpcEVxWXRtRVk5RUVDOWJ5VHpaclN0alpxSWx5dk8tVXhyUGppTjVDSk9EQQ?oc=5",
       "published": "22-Dec-2026 22:32 UTC",
       "published_iso": "2026-12-22T22:32:25+00:00"
-    },
-    {
-      "category": "Finance & Markets",
-      "title": "Notifications",
-      "source": "Reserve Bank of India",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oSXUtaktZQWtzQ21HQ1ZIOHlNbVYxcVhCSzZabnFQc25WNXJtTEVUaENQLVBRWE9YLWVRenB6WXB2WWY5eUFDQ1dQOFR3VUdJQXJadS03VXpQVDAwRnRBQXJ6R0lCS3VLOWsweE1JTjJpTG5R?oc=5",
-      "published": "22-Dec-2026 16:54 UTC",
-      "published_iso": "2026-12-22T16:54:46+00:00"
-    },
-    {
-      "category": "Economy",
-      "title": "How vulnerable is India to El Ni\u00f1o and high global fuel and fertilizer prices?",
-      "source": "IFPRI",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWZpalRCakJ2WGJyenBsWURybnliVGR4N1hSOXh2aElpV0JBRmlpRjNsamktdjdpNExncG51WHZYMlg0THdWd2dkUmtCSWNObXhtcktucGFLeUV1M3AwWE9HT0F6ZlVOQWNyZmJqazBzQ2l2N2MyRGlZMGtlRXNTd0NVT0pTYkU5dnQxZzlqY0dPNmJOTDFvY281V2cyY2ItVW92alQ0QUw?oc=5",
-      "published": "22-Dec-2026 15:26 UTC",
-      "published_iso": "2026-12-22T15:26:06+00:00"
-    },
-    {
-      "category": "Finance & Markets",
-      "title": "India\u2019s banking liquidity deficit hits 17-year high of \u20b93.4 lakh crore",
-      "source": "ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVc3M21WdDk0UjlVZzJTV2NxaHpSLXhqWFV3c0V1TmEzTm04enNiVGdzcWpOVGRLcHFINGpNRjM2d2s1Q0RYZ3ZUbW1EbmRqN2hlc3RJdHFkUHp1ZlB5V25GYnFOSEFRWXd5aFZrOGxqMHc0bDBhUkZraGNfcURmUU05QkJrdy1rdVVNX3RUR0ZHcUtPUk9qYzBBYU9XZmViOXFsMk0xZ3hsRXpQWkZxTnBR0gG3AUFVX3lxTE1BMkhNOUxzSHBKWXJfbmtXcXhMUW43aE5MM2pKM0xqN24tRDhrajZJRGRfN3lhVVpIcllmd050c0JwenZ0OF9nOVFUNDJWRWtnWll1cXE0bTZvY0ZwTVl3cGtXR2ZUak5jNEZpTGxOSjZfWXBNMUpNclVEWXd6dGdRVjBYR3RVSGZJLWhSZjZDTTBLZmNMWjhock95bElGWk8xQ1VrbU05NjBMeUFWX2dkRldnaVUtMA?oc=5",
-      "published": "22-Dec-2026 12:54 UTC",
-      "published_iso": "2026-12-22T12:54:32+00:00"
     },
     {
       "category": "Finance & Markets",
