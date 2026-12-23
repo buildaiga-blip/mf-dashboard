@@ -1,46 +1,46 @@
 {
-  "updated": "22-Dec-2026 14:48",
+  "updated": "23-Dec-2026 14:39",
   "current_policy_rates": {
     "bank_rate": {
       "label": "Bank Rate",
       "value": 6.25,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "msf_rate": {
       "label": "Marginal Standing Facility (MSF) Rate",
       "value": 6.25,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "repo_rate": {
       "label": "Repo Rate",
       "value": 6.0,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "reverse_repo_rate": {
       "label": "Reverse Repo Rate",
       "value": 3.35,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "sdf_rate": {
       "label": "Standing Deposit Facility (SDF) Rate",
       "value": 5.75,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     }
   },
   "market_pulse": {
-    "sensex": 83277.82,
-    "nifty": 25562.55,
-    "as_of": "2026-12-22",
+    "sensex": 82831.56,
+    "nifty": 25465.2,
+    "as_of": "2026-12-23",
     "source": "RBI homepage (rbi.org.in)"
   },
   "indicators": {
@@ -457,10 +457,6 @@
       "unit": "\u20b9 per $",
       "source": "FBIL via Frankfurter API",
       "points": [
-        {
-          "date": "2021-12-22",
-          "value": 75.5947
-        },
         {
           "date": "2021-12-23",
           "value": 75.3481
@@ -5280,9 +5276,13 @@
         {
           "date": "2026-12-15",
           "value": 92.213
+        },
+        {
+          "date": "2026-12-16",
+          "value": 91.9857
         }
       ],
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "repo_rate": {
       "label": "RBI Repo Rate (from official RBI announcements)",
@@ -5843,9 +5843,14 @@
           "date": "2026-12-22",
           "value": 6.0,
           "note": "RBI homepage 'Current Rates' panel (rbi.org.in)"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 6.0,
+          "note": "RBI homepage 'Current Rates' panel (rbi.org.in)"
         }
       ],
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     "wpi_yoy": {
       "label": "WPI (All Commodities Index)",
