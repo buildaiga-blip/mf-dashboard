@@ -599,6 +599,11 @@
       "link": "https://www.rbi.org.in/home.aspx",
       "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "value": 6.25
+    },
+    "2027-01-02": {
+      "link": "https://www.rbi.org.in/home.aspx",
+      "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
+      "value": 6.25
     }
   },
   "msf_rate": {
@@ -1198,6 +1203,11 @@
       "value": 6.25
     },
     "2026-12-31": {
+      "link": "https://www.rbi.org.in/home.aspx",
+      "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
+      "value": 6.25
+    },
+    "2027-01-02": {
       "link": "https://www.rbi.org.in/home.aspx",
       "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "value": 6.25
@@ -1803,6 +1813,11 @@
       "link": "https://www.rbi.org.in/home.aspx",
       "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "value": 6.0
+    },
+    "2027-01-02": {
+      "link": "https://www.rbi.org.in/home.aspx",
+      "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
+      "value": 6.0
     }
   },
   "reverse_repo_rate": {
@@ -2405,6 +2420,11 @@
       "link": "https://www.rbi.org.in/home.aspx",
       "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "value": 3.35
+    },
+    "2027-01-02": {
+      "link": "https://www.rbi.org.in/home.aspx",
+      "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
+      "value": 3.35
     }
   },
   "sdf_rate": {
@@ -3004,6 +3024,11 @@
       "value": 5.75
     },
     "2026-12-31": {
+      "link": "https://www.rbi.org.in/home.aspx",
+      "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
+      "value": 5.75
+    },
+    "2027-01-02": {
       "link": "https://www.rbi.org.in/home.aspx",
       "note": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "value": 5.75

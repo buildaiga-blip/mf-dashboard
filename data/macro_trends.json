@@ -1,43 +1,48 @@
 {
-  "updated": "01-Jan-2027 15:36",
+  "updated": "02-Jan-2027 14:15",
   "current_policy_rates": {
     "bank_rate": {
       "label": "Bank Rate",
       "value": 6.25,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "msf_rate": {
       "label": "Marginal Standing Facility (MSF) Rate",
       "value": 6.25,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "repo_rate": {
       "label": "Repo Rate",
       "value": 6.0,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "reverse_repo_rate": {
       "label": "Reverse Repo Rate",
       "value": 3.35,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     },
     "sdf_rate": {
       "label": "Standing Deposit Facility (SDF) Rate",
       "value": 5.75,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-02",
       "source_title": "RBI homepage 'Current Rates' panel (rbi.org.in)",
       "link": "https://www.rbi.org.in/home.aspx"
     }
   },
-  "market_pulse": {},
+  "market_pulse": {
+    "sensex": 82965.33,
+    "nifty": 25526.0,
+    "as_of": "2027-01-02",
+    "source": "RBI homepage (rbi.org.in)"
+  },
   "indicators": {
     "cpi_index": {
       "label": "CPI (All Items, Index)",
@@ -5875,9 +5880,14 @@
           "date": "2026-12-31",
           "value": 6.0,
           "note": "RBI homepage 'Current Rates' panel (rbi.org.in)"
+        },
+        {
+          "date": "2027-01-02",
+          "value": 6.0,
+          "note": "RBI homepage 'Current Rates' panel (rbi.org.in)"
         }
       ],
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-02"
     },
     "wpi_yoy": {
       "label": "WPI (All Commodities Index)",
